@@ -1,4 +1,4 @@
-// Copyright (c) 2025 PhosXD
+// Copyright (c) 2025-2027 PhosXD
 
 import {system, world, RawMessage, CustomCommandOrigin, CustomCommandSource, CustomCommandResult} from '@minecraft/server';
 import {Dictionary, CommandNamespace} from './CONST';

@@ -1,4 +1,4 @@
-xcopy "../src" "./out" /s
+xcopy "../src" "out" /s
 call tsc
-py removeTsFiles.py
-uglifyjs-folder "./out/BP/scripts" --output "./out/BP/scripts" --each --extension ".js"
+python removeTsFiles.py
+uglifyjs-folder "out/BP/scripts" --output "out/BP/scripts" --each --extension ".js"

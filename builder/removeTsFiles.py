@@ -1,5 +1,5 @@
 import os
-dir = r'./out/BP/scripts'
+dir = r'out/BP/scripts'
 
 # Recursively remove TypeScript files.
 def bleh(dir):

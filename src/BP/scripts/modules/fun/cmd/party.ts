@@ -5,10 +5,11 @@ import {partying} from '../module';
 
 
 const defaultLength:number = 10; // Party duration in seconds.
+const maxLength:number = 60;
 const interval:number = 5; // Interval in ticks.
-const partyDistance:number = 15;
-const particleCount:number = 6;
-const particleSpread:number = 2.8;
+const partyDistance:number = 12;
+const particleCount:number = 5;
+const particleSpread:number = 2.2;
 
 
 
@@ -26,6 +27,7 @@ function Callback(context:ShardCommandContext, args:Array<any>) {
     };
     let seconds:number = args[0];
     if (!seconds) {seconds = defaultLength};
+    if (seconds > maxLength) {seconds = maxLength};
     const maxIterations:number = seconds*interval
 
     let runId:number;
@@ -43,7 +45,7 @@ function Callback(context:ShardCommandContext, args:Array<any>) {
             i += 1;
             try {
                 // Make mobs jumps.
-                if (entity.isOnGround && entity.typeId !== 'minecraft:player') {entity.applyKnockback({x:0,z:0}, 0.5)};
+                if (entity.isOnGround && entity.typeId !== 'minecraft:player') {entity.applyKnockback({x:0,z:0}, 0.4)};
                 // Summon particles.
                 generateParticles(context.dimension, entity.getHeadLocation());
             } catch {};
@@ -58,7 +60,7 @@ function Callback(context:ShardCommandContext, args:Array<any>) {
     else if (random <= 0.75) {music_choice = 'record.blocks'}
     else if (random <= 1.0) {music_choice = 'record.chirp'};
     system.run(()=>{
-        context.dimension.playSound(music_choice, context.location, {volume:0.8});
+        context.dimension.playSound(music_choice, context.location, {volume:0.75});
     });
     // End music & remove from list.
     system.runTimeout(()=>{

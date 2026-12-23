@@ -84,7 +84,7 @@ shard.core.cmd.eval.success=Running the code now.
 ## cmd: hcLoad
 shard.core.cmd.hcLoad.brief=Load hard-copy data. If text is too long, use a command block.
 ## cmd: hcPrintEntity
-shard.core.cmd.hcPrintEntity.brief=Print an entity as a hard-copy. Some components, & entity variants are not copied.
+shard.core.cmd.hcPrintEntity.brief=Print hard-copy of an entity or dropped item. Some components, & entity variants are not captured.
 ## cmd: module
 shard.core.cmd.module.brief=Open module configuration, or perform actions.
 shard.core.cmd.module.info=\n§5ID: §7%s§r\n§5Description: §7%s§r\n§5Commands: §r%s§r

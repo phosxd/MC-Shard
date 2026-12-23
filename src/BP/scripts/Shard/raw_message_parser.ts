@@ -1,3 +1,5 @@
+// Copyright (c) 2025-2027 PhosXD
+
 import {RawMessage} from '@minecraft/server';
 import {translate} from './LANG';
 

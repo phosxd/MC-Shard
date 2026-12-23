@@ -1,4 +1,4 @@
-// Copyright (c) 2025 PhosXD
+// Copyright (c) 2025-2027 PhosXD
 
 import {World, CustomCommandParameter, CommandPermissionLevel, Dimension, RawMessage, Vector3, Vector2, CustomCommandStatus, Block, Entity, Player} from '@minecraft/server';
 import {ShardFormElement} from './form';
