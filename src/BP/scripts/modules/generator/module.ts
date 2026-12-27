@@ -759,6 +759,8 @@ export const Module = new ShardModule(
             'cmd/generate',
             'cmd/addTerrain',
             'cmd/removeTerrain',
+            'cmd/listTerrain',
+            'cmd/getTerrain',
         ],
         commandEnums: CommandEnums,
         settingElements: [

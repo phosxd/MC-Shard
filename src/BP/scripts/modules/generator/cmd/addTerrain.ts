@@ -8,7 +8,7 @@ function Callback(_context:ShardCommandContext, args:Array<any>) {
     const json = (args[1] as string);
     const allTerrain = Module.getProperty('terrain');
     // Return error if name taken.
-    if (GetTerrain(id)) {return {message:{translate:'shard.error.duplicateName'}, status:1}};
+    if (GetTerrain(id) != undefined) {return {message:{translate:'shard.error.duplicateName'}, status:1}};
     // Add terrain.
     allTerrain[id] = JSON.parse(json);
     Module.setProperty('terrain', allTerrain);
